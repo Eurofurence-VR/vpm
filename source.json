@@ -4,13 +4,19 @@
   "url": "https://eurofurence-vr.github.io/vpm/index.json",
   "author": "OT&T Labs",
   "packages": [
-    "Eurofurence-VR/UdonMQTT"
+    "Eurofurence-VR/UdonMQTT",
+    "Eurofurence-VR/VR-Phone-World-Edition"
   ],
   "apps": [
     {
       "repo": "Eurofurence-VR/UdonMQTT-Bridge",
       "name": "UdonMQTT-Bridge",
       "description": "Connects a VRChat world that uses UdonMQTT to an MQTT broker. Runs on the PC that plays VRChat."
+    },
+    {
+      "repo": "Eurofurence-VR/UdonMQTT-VRPhone",
+      "name": "UdonMQTT-VRPhone",
+      "description": "Connects the VR Phone in a world to a SIP phone system, for real calls from inside VRChat. Needs UdonMQTT-Bridge on the same MQTT broker."
     }
   ]
 }

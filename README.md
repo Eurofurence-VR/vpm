@@ -1,6 +1,6 @@
 # Eurofurence VR - VPM listing on GitHub
 
-VRChat Package Manager listing with **UdonMQTT**, plus the download of the Windows app that belongs to it. All files come from the GitHub releases of their repos.
+VRChat Package Manager listing with **UdonMQTT** and **VR Phone World Edition**, plus downloads of the two Windows apps that belong to them. All files come from the GitHub releases of their repos.
 
 **Page:** https://eurofurence-vr.github.io/vpm/
 **Listing for VCC:** `https://eurofurence-vr.github.io/vpm/index.json`
@@ -8,7 +8,9 @@ VRChat Package Manager listing with **UdonMQTT**, plus the download of the Windo
 | | Repo | How to get it |
 |---|---|---|
 | UdonMQTT | [UdonMQTT](https://github.com/Eurofurence-VR/UdonMQTT) | Unity package, through VCC |
+| VR Phone World Edition | [VR-Phone-World-Edition](https://github.com/Eurofurence-VR/VR-Phone-World-Edition) | Unity package, through VCC. Also needs the [OT&T Labs listing](https://ot-t-labs.github.io/vpm/) (ScribanGen, OTT UI Builder) |
 | UdonMQTT-Bridge | [UdonMQTT-Bridge](https://github.com/Eurofurence-VR/UdonMQTT-Bridge) | Windows app, installer or ZIP on the page |
+| UdonMQTT-VRPhone | [UdonMQTT-VRPhone](https://github.com/Eurofurence-VR/UdonMQTT-VRPhone) | Windows app, installer or ZIP on the page |
 
 ## How it works
 
