@@ -8,7 +8,8 @@ VRChat Package Manager listing with **UdonMQTT** and **VR Phone World Edition**,
 | | Repo | How to get it |
 |---|---|---|
 | UdonMQTT | [UdonMQTT](https://github.com/Eurofurence-VR/UdonMQTT) | Unity package, through VCC |
-| VR Phone World Edition | [VR-Phone-World-Edition](https://github.com/Eurofurence-VR/VR-Phone-World-Edition) | Unity package, through VCC. Also needs the [OT&T Labs listing](https://ot-t-labs.github.io/vpm/) (ScribanGen, OTT UI Builder) |
+| VR Phone World Edition | [VR-Phone-World-Edition](https://github.com/Eurofurence-VR/VR-Phone-World-Edition) | Unity package, through VCC |
+| OTT UI Builder, ScribanGen | [OTT-UI-Builder](https://github.com/OT-T-Labs/OTT-UI-Builder), [ScribanGen](https://github.com/OT-T-Labs/ScribanGen) | Come with VR Phone World Edition through VCC. The [OT&T Labs listing](https://ot-t-labs.github.io/vpm/) has them too |
 | UdonMQTT-Bridge | [UdonMQTT-Bridge](https://github.com/Eurofurence-VR/UdonMQTT-Bridge) | Windows app, installer or ZIP on the page |
 | UdonMQTT-VRPhone | [UdonMQTT-VRPhone](https://github.com/Eurofurence-VR/UdonMQTT-VRPhone) | Windows app, installer or ZIP on the page |
 

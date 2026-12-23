@@ -5,7 +5,9 @@
   "author": "OT&T Labs",
   "packages": [
     "Eurofurence-VR/UdonMQTT",
-    "Eurofurence-VR/VR-Phone-World-Edition"
+    "Eurofurence-VR/VR-Phone-World-Edition",
+    "OT-T-Labs/OTT-UI-Builder",
+    "OT-T-Labs/ScribanGen"
   ],
   "apps": [
     {
